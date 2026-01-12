@@ -1,0 +1,93 @@
+
+/* File: style.css */
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 400px;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+h2 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+.subtitle {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+form input, .container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+.checkbox {
+  font-size: 13px;
+  color: #444;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 15px;
+}
+button {
+  width: 100%;
+  padding: 12px;
+  background: #1a73e8;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+}
+button:hover {
+  background: #1558b0;
+}
+.btn {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  margin-top: 10px;
+  background: #1a73e8;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+}
+.btn.outline {
+  background: transparent;
+  border: 1px solid #1a73e8;
+  color: #1a73e8;
+}
+.card, .task-box, .pending-box {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 6px;
+  margin-top: 15px;
+  text-align: center;
+}
+.login-text {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 15px;
+}
+.login-text a {
+  color: #1a73e8;
+  text-decoration: none;
+}
